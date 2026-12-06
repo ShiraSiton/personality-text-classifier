@@ -12,6 +12,12 @@ The project demonstrates a complete machine learning workflow, from dataset prep
 - Interactive web interface built with Streamlit.
 - Separate training and prediction scripts.
 
+## Application Demo
+
+Here is a preview of the interactive Streamlit application:
+
+![Personality Classifier App](images/app-demo.png)
+
 ## Technologies
 
 - Python
